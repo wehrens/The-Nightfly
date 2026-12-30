@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The NightFly Jazz Combo</title>
+<meta name="description" content="The NightFly Jazz Combo neemt even een pauze. We'll be back!">
+<meta name="theme-color" content="#0B1128">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format("woff2")}
+:root{--night:#0B1128;--cream:#F5EDDB;--cream-dim:#CFC6B2;--moon:#E8C34E}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--night);color:var(--cream);font-family:"Jost",system-ui,sans-serif;display:grid;place-items:center;text-align:center;padding:2rem 1.25rem;overflow:hidden;position:relative}
+.sky{position:fixed;inset:0;pointer-events:none}
+.sky i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--cream);opacity:.35}
+.sky i.g{background:var(--moon);opacity:.7}
+main{position:relative;max-width:34rem}
+img{width:min(18rem,70vw);height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 30px 80px -20px rgba(232,195,78,.18);margin:0 auto 2.25rem;display:block}
+h1{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:0 0 1rem}
+p{color:var(--cream-dim);font-size:1.1rem;line-height:1.6;margin:0}
+p .back{display:block;margin-top:.5rem;color:var(--moon);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.6rem}
+@media (prefers-reduced-motion:no-preference){
+  .sky i{animation:twinkle 5s ease-in-out infinite}
+  .sky i:nth-child(3n){animation-delay:1.7s}
+  .sky i:nth-child(4n){animation-delay:3.1s}
+  img{animation:rise 2.4s cubic-bezier(.16,.84,.3,1) .15s both}
+  h1,p{animation:fade 1.2s ease 1.2s both}
+}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.8}}
+@keyframes rise{from{opacity:0;transform:translateY(40%) scale(.94)}25%{opacity:1}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <i style="top:12%;left:8%"></i><i class="g" style="top:22%;left:44%"></i><i style="top:70%;left:14%"></i>
+  <i style="top:35%;left:92%"></i><i class="g" style="top:84%;left:58%"></i><i style="top:8%;left:70%"></i>
+  <i style="top:55%;left:6%"></i><i style="top:90%;left:88%"></i><i class="g" style="top:46%;left:4%"></i>
+  <i style="top:18%;left:26%"></i><i style="top:64%;left:84%"></i><i style="top:6%;left:52%"></i>
+  <i style="top:14%;left:85%"></i><i class="g" style="top:16.5%;left:87.2%"></i>
+</div>
+<main>
+  <img src="logo.jpg" alt="The NightFly Jazz Combo" width="640" height="640">
+  <h1>We nemen even een break</h1>
+  <p>The NightFly is er even tussenuit.<span class="back">But… we'll be back!</span></p>
+</main>
+<script data-goatcounter="https://thenightfly.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
